@@ -1,0 +1,12 @@
+*.bit
+*.rar
+*.zip
+*.rpt
+*.qor
+*.status
+*.area
+*.timing
+*.log
+*.jou
+*.tmp
+__pycache__/
